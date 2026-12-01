@@ -6,6 +6,7 @@ import { HeroSection } from './components/HeroSection';
 import { FlashDealsSection } from './components/FlashDealsSection';
 import { CatalogSection } from './components/CatalogSection';
 import { RecentlyViewed } from './components/RecentlyViewed';
+import { AboutSection } from './components/AboutSection';
 import { EditorialFooter } from './components/EditorialFooter';
 import { ProductModal } from './components/ProductModal';
 import { CartDrawer } from './components/CartDrawer';
@@ -27,6 +28,7 @@ export const App: React.FC = () => {
           <FlashDealsSection />
           <CatalogSection />
           <RecentlyViewed />
+          <AboutSection />
         </main>
         <EditorialFooter />
 

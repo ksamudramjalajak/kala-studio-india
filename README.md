@@ -8,6 +8,9 @@
 
 > **Live Storefront (GitHub Pages):** https://ksamudramjalajak.github.io/kala-studio-india/ *(enable **Settings → Pages → Source: GitHub Actions** once in your repo settings)*
 
+### About
+> **Modern Indian craft, audio & lifestyle e-commerce storefront built with React 18, TypeScript & Vite — featuring INR (₹) default pricing, UPI / RuPay / COD checkout, PIN-code delivery estimation, and Ivory Silk / Midnight Indigo themes.**
+
 A full-featured, responsive Indian lifestyle, audio, workspace, and everyday-carry e-commerce web application built with **React 18**, **TypeScript**, and **Vite**. Designed around a warm Indian heritage-meets-modern color palette (**Ivory Silk**, **Peacock Indigo**, **Saffron Terracotta**, **Peacock Teal**, and **Temple Gold**) with both Light and Midnight Indigo Dark themes.
 
 ---

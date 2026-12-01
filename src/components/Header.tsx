@@ -92,6 +92,15 @@ export const Header: React.FC = () => {
               {cat === 'All' ? 'Shop All' : cat}
             </button>
           ))}
+          <button
+            type="button"
+            className="nav-link"
+            onClick={() =>
+              document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })
+            }
+          >
+            About
+          </button>
         </nav>
 
         <div className="header-actions">
@@ -187,6 +196,16 @@ export const Header: React.FC = () => {
                 {cat === 'All' ? 'Shop All Objects' : cat}
               </button>
             ))}
+            <button
+              type="button"
+              className="mobile-nav-link"
+              onClick={() => {
+                setMobileMenuOpen(false);
+                document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' });
+              }}
+            >
+              About Kala Studio
+            </button>
           </div>
         </div>
       )}

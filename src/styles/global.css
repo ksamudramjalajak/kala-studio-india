@@ -324,7 +324,7 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
   height: 70px;
 }
 
@@ -374,16 +374,17 @@ button {
 .desktop-nav {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 2px;
 }
 
 .nav-link {
   background: transparent;
   border: none;
-  padding: 8px 12px;
+  padding: 7px 10px;
   border-radius: 999px;
-  font-size: 0.85rem;
+  font-size: 0.82rem;
   font-weight: 600;
+  white-space: nowrap;
   color: var(--text-muted);
   transition: color 0.16s ease, background 0.16s ease;
 }
@@ -3323,6 +3324,12 @@ button {
 }
 
 /* About Section */
+#flash-deals,
+#catalog,
+#about {
+  scroll-margin-top: 84px;
+}
+
 .about-section {
   padding: 56px 0 64px;
   border-top: 1px solid var(--border);
@@ -3458,6 +3465,16 @@ button {
 }
 
 /* Responsive Breakpoints */
+@media (max-width: 1360px) {
+  .search-placeholder,
+  .search-trigger kbd {
+    display: none;
+  }
+  .search-trigger {
+    padding: 8px;
+  }
+}
+
 @media (max-width: 1120px) {
   .desktop-nav {
     display: none;

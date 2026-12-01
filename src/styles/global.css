@@ -410,6 +410,7 @@ button {
   padding: 7px 12px;
   font-size: 0.82rem;
   color: var(--text-muted);
+  white-space: nowrap;
   transition: border-color 0.16s ease;
 }
 

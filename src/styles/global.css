@@ -554,7 +554,7 @@ button {
 .hero-content {
   position: relative;
   z-index: 2;
-  max-width: 620px;
+  max-width: 560px;
   padding: 56px 48px;
   color: #ffffff;
 }
@@ -3328,6 +3328,9 @@ button {
   }
   .mobile-only {
     display: inline-flex;
+  }
+  .hero-spotlight-card {
+    display: none;
   }
   .category-pills-row {
     grid-template-columns: repeat(3, 1fr);

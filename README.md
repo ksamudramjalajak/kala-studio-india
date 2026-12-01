@@ -1,5 +1,13 @@
 # KALA STUDIO (काला इंडिया) — Modern Indian E-Commerce Storefront
 
+![React](https://img.shields.io/badge/React-18.3-1A2744?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.6-1A2744?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Vite](https://img.shields.io/badge/Vite-6.0-1A2744?style=for-the-badge&logo=vite&logoColor=FFD62E)
+![Lucide](https://img.shields.io/badge/Lucide_Icons-0.468-D95D24?style=for-the-badge)
+![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub_Pages-0F6E6E?style=for-the-badge&logo=github)
+
+> **Live Storefront (GitHub Pages):** https://ksamudramjalajak.github.io/kala-studio-india/ *(enable **Settings → Pages → Source: GitHub Actions** once in your repo settings)*
+
 A full-featured, responsive Indian lifestyle, audio, workspace, and everyday-carry e-commerce web application built with **React 18**, **TypeScript**, and **Vite**. Designed around a warm Indian heritage-meets-modern color palette (**Ivory Silk**, **Peacock Indigo**, **Saffron Terracotta**, **Peacock Teal**, and **Temple Gold**) with both Light and Midnight Indigo Dark themes.
 
 ---
